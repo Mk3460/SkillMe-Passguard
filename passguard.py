@@ -1,6 +1,5 @@
 import getpass
 password = getpass.getpass("Enter your password: ")
-#print('Your password is', len(password), 'characters long.')
 
 def check_password_length(password):
     score = 0
@@ -56,7 +55,7 @@ if score <= 2:
 elif score == 3:
     print('Password is medium.')
 else:
-    print('Password is strong.') 
+    print('Password is strong.')
 
 if not check_password_uppercase(password):
     print(" Tip: Add uppercase letters to your password.")
@@ -67,4 +66,4 @@ if not check_password_numbers(password):
 if not check_password_symbols(password):
     print(" Tip: Add symbols to your password.")
 if len(password) < 12:
-    print(" Tip: Make your password longer (at least 12 characters).")   
+    print(" Tip: Make your password longer (at least 12 characters).")

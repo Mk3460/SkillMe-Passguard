@@ -1,6 +1,5 @@
 import getpass
 password = getpass.getpass("Enter your password: ")
-#print('Your password is', len(password), 'characters long.')
 
 def check_password_strength(password):
     score = 0
